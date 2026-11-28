@@ -33,7 +33,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Newcastle upon Tyne, United Kingdom",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -163,7 +163,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Tallinn, Estonia",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": true,
@@ -235,14 +235,14 @@
       "lat": 49.1813403,
       "lng": -0.3635615
     },
-    "homepage": "https://sciprofiles.com/profile/2674070?utm_source=mdpi.com&utm_medium=website&utm_campaign=avatar_name",
+    "homepage": null,
     "email": "nizar.abcha@unicaen.fr",
     "academicTitle": "Professor",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0002-2795-6649",
       "google_scholar": "CsobrFQAAAAJ",
       "researchgate": "Nizar-Abcha-2",
-      "linkedin": null,
+      "linkedin": "nizar-abcha-b0bb98116",
       "github": null,
       "twitter": null,
       "scopus": null,
@@ -271,7 +271,7 @@
     "llm_enhanced": true,
     "institutionType": "university",
     "improvedLocationString": "Kaskelen, Almaty Region, Kazakhstan",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "collaboratorName": {
       "firstName": "Madina",
       "lastName": "Abdykarim",
@@ -340,7 +340,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Caen, France",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -413,7 +413,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Grenoble, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -486,7 +486,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -616,7 +616,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Bilbao, Spain",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -686,7 +686,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Abu Dhabi, United Arab Emirates",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -757,7 +757,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Kangar, Malaysia",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -814,7 +814,7 @@
     "institutionType": "university",
     "researchGroup": "Laboratoire J.A. Dieudonné",
     "alternateLocations": "(formerly at) Laboratoire J.A. Dieudonné, Université Côte d'Azur, Nice, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "isFormerAffiliation": true,
     "_entry_hash": "1c97e436b0ce7585fc76a42219e28900",
     "locationString": "Nice, France",
@@ -849,8 +849,8 @@
     "firstName": "Alberto",
     "lastName": "Amato",
     "fullName": "Alberto Amato",
-    "affiliation": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
-    "university": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
+    "affiliation": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
+    "university": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
     "city": "Grenoble",
     "country": "France",
     "llm_enhanced": true,
@@ -870,7 +870,7 @@
     },
     "homepage": null,
     "email": "alberto.amato@cea.fr",
-    "academicTitle": "Researcher",
+    "academicTitle": "Principal Investigator / Group Leader",
     "profiles": {
       "orcid": null,
       "google_scholar": "gr1x3uUAAAAJ",
@@ -926,7 +926,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Agadir, Morocco",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -983,7 +983,7 @@
     "department": "Department of Physics",
     "institutionType": "university",
     "improvedLocationString": "Burnaby, Canada",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "742c32dc0ba092a9c63a0d596da3bbf2",
     "locationString": "Burnaby, Canada",
     "coordinates": {
@@ -1052,7 +1052,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Turkistan, Kazakhstan",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": true,
@@ -1086,7 +1086,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 18,
@@ -1173,7 +1173,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Doha, Qatar",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1189,13 +1189,13 @@
     },
     "homepage": "https://www.hbku.edu.qa/en/staff/dr-micha%C3%ABl-aupetit",
     "email": "maupetit@hbku.edu.qa",
-    "academicTitle": "Research Scientist",
+    "academicTitle": "Senior Scientist",
     "profiles": {
-      "orcid": null,
-      "google_scholar": null,
-      "researchgate": null,
+      "orcid": "0000-0001-6321-5242",
+      "google_scholar": "UszzuaAAAAAJ",
+      "researchgate": "Michael-Aupetit",
       "linkedin": null,
-      "github": null,
+      "github": "michaelaupetit",
       "twitter": null,
       "scopus": null,
       "loop": null
@@ -1252,7 +1252,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 21,
@@ -1287,7 +1287,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1330,8 +1330,8 @@
     "firstName": "Olivier",
     "lastName": "Bastien",
     "fullName": "Olivier Bastien",
-    "affiliation": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
-    "university": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
+    "affiliation": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
+    "university": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
     "city": "Grenoble",
     "country": "France",
     "llm_enhanced": true,
@@ -1344,11 +1344,11 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
+        "affiliation": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
         "university": null,
         "institutionType": "research_institute",
         "department": null,
-        "researchGroup": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)"
+        "researchGroup": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)"
       },
       "locationInformation": {
         "city": "Grenoble",
@@ -1358,7 +1358,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Grenoble, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1374,7 +1374,7 @@
     },
     "homepage": null,
     "email": null,
-    "academicTitle": "Professor",
+    "academicTitle": "Researcher",
     "profiles": {
       "orcid": null,
       "google_scholar": "u8FhSSgAAAAJ",
@@ -1413,7 +1413,7 @@
     ],
     "department": "Mathematics Department",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "24bfec80757fe51382dbb6585404d3af",
     "locationString": "Abu Dhabi, United Arab Emirates",
     "coordinates": {
@@ -1551,7 +1551,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Kajang, Malaysia",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1626,7 +1626,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Abu Dhabi, United Arab Emirates",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1660,7 +1660,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 27,
@@ -1668,7 +1668,7 @@
     "lastName": "Beisel",
     "fullName": "Sonya Beisel",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -1696,7 +1696,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Novosibirsk, Russia",
           "isAmbiguous": false,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -1817,7 +1817,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "La Rochelle, France",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -1859,8 +1859,8 @@
     "lastName": "Blackmore",
     "fullName": "Denis Blackmore",
     "affiliation": "Department of Mathematical Sciences",
-    "university": "Institute of Technology",
-    "city": "New Jersey",
+    "university": "New Jersey Institute of Technology",
+    "city": "Newark",
     "country": "United States of America",
     "llm_enhanced": true,
     "nameVariants": [
@@ -1870,18 +1870,18 @@
     "institutionType": "university",
     "locationConfidence": 0.8,
     "_entry_hash": "1313561bcd58ac9591613f11c8a6413f",
-    "locationString": "New Jersey, United States of America",
+    "locationString": "Newark, United States of America",
     "coordinates": {
-      "lat": 40.0757384,
-      "lng": -74.4041622
+      "lat": 40.7357,
+      "lng": -74.1724
     },
-    "homepage": "https://math.hawaii.edu/~yury/",
+    "homepage": "https://gsl.njit.edu/people/faculty/blackmore.html",
     "email": "denis.l.blackmore@njit.edu",
-    "academicTitle": "Professor",
+    "academicTitle": "Professor of Mathematical Sciences",
     "profiles": {
       "orcid": null,
-      "google_scholar": null,
-      "researchgate": null,
+      "google_scholar": "K1YZjsUAAAAJ",
+      "researchgate": "Denis-Blackmore",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -1902,23 +1902,23 @@
     "firstName": "Stéphanie",
     "lastName": "Bolik",
     "fullName": "Stéphanie Bolik",
-    "affiliation": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
-    "university": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
-    "city": "Grenoble",
+    "affiliation": "Nantes Université",
+    "university": "Nantes Université",
+    "city": "Nantes",
     "country": "France",
     "llm_enhanced": true,
     "nameVariants": [
       "Stéphanie Bolik"
     ],
     "institutionType": "research_institute",
-    "researchGroup": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
+    "researchGroup": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
     "improvedLocationString": "Grenoble, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "7a19149c98e925a0d4762c7607f8e263",
-    "locationString": "Grenoble, France",
+    "locationString": "Nantes, France",
     "coordinates": {
-      "lat": 45.1875602,
-      "lng": 5.7357819
+      "lat": 47.2184,
+      "lng": -1.5536
     },
     "homepage": null,
     "email": null,
@@ -1940,7 +1940,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 32,
@@ -1962,7 +1962,7 @@
       },
       "affiliationDetails": {
         "affiliation": "Laboratoire Interuniversitaire de Biologie de la Motricité (LIBM)",
-        "university": "Université Savoie Mont Blanc",
+        "university": "University Savoie Mont Blanc",
         "institutionType": "university",
         "department": null,
         "researchGroup": "Laboratoire Interuniversitaire de Biologie de la Motricité (LIBM)"
@@ -1975,7 +1975,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2021,7 +2021,7 @@
     "lastName": "Bresch",
     "fullName": "Didier Bresch",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -2036,7 +2036,7 @@
         },
         "affiliationDetails": {
           "affiliation": "Laboratoire de Mathématiques (LAMA)",
-          "university": "Université Savoie Mont Blanc",
+          "university": "University Savoie Mont Blanc",
           "institutionType": "university",
           "department": "Laboratoire de Mathématiques",
           "researchGroup": "LAMA"
@@ -2049,7 +2049,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Chambéry, France",
           "ambiguousLocations": [],
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -2103,7 +2103,7 @@
     ],
     "institutionType": "university",
     "improvedLocationString": "New York, United States of America",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "2717a8ea2dc5d35614b31de79ae0e11e",
     "locationString": "New York, United States of America",
     "coordinates": {
@@ -2166,7 +2166,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2180,9 +2180,9 @@
       "lat": 45.6470041,
       "lng": 5.8595715
     },
-    "homepage": null,
-    "email": null,
-    "academicTitle": null,
+    "homepage": "https://www.univ-smb.fr/locie/en/catherine-buhe-enseignant-chercheur-membre-du-locie/",
+    "email": "catherine.buhe@univ-smb.fr",
+    "academicTitle": "Maître de conférences",
     "profiles": {
       "orcid": null,
       "google_scholar": null,
@@ -2200,7 +2200,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 36,
@@ -2236,7 +2236,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Lyon, France",
           "ambiguousLocations": [],
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -2307,7 +2307,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Rouen, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2380,7 +2380,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Rende, Italy",
         "ambiguousLocations": [],
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2436,7 +2436,7 @@
     ],
     "institutionType": "university",
     "improvedLocationString": "Santiago, Chile",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "2727dff90e034b775639b0335cc5673f",
     "locationString": "Santiago, Chile",
     "coordinates": {
@@ -2499,7 +2499,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Seattle, Washington, United States of America",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2574,7 +2574,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Toulouse, France",
         "ambiguousLocations": [],
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2633,7 +2633,7 @@
     ],
     "institutionType": "university",
     "researchGroup": "Laboratoire Amiénois de Mathématique Fondamentale et Appliquée",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "c025e54628289685a28c79cfc5f99559",
     "locationString": "Amiens, France",
     "coordinates": {
@@ -2702,7 +2702,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Saskatoon, Canada",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2776,7 +2776,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -2833,13 +2833,13 @@
       "lat": 34.6852901,
       "lng": 33.0332657
     },
-    "homepage": null,
+    "homepage": "https://www.cut.ac.cy/faculties/fet/eecse/department_staff/academic_staff/paul.christodoulides/?languageId=1",
     "email": "paul.christodoulides@cut.ac.cy",
-    "academicTitle": "Professor",
+    "academicTitle": "Assistant Professor",
     "profiles": {
-      "orcid": null,
-      "google_scholar": null,
-      "researchgate": null,
+      "orcid": "0000-0002-2229-8798",
+      "google_scholar": "taQfkX0AAAAJ",
+      "researchgate": "Paul-Christodoulides",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -2852,7 +2852,13 @@
       "i10_index": null,
       "publications_count": null
     },
-    "researchInterests": [],
+    "researchInterests": [
+      "renewable energy systems",
+      "geothermal energy",
+      "water waves",
+      "free surface flows",
+      "statistical modeling"
+    ],
     "searchConfidence": 0.25
   },
   {
@@ -2861,7 +2867,7 @@
     "lastName": "Chubarov",
     "fullName": "Leonid Chubarov",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -2922,7 +2928,7 @@
       "lat": 43.7009358,
       "lng": 7.2683912
     },
-    "homepage": "https://www.math.cmu.edu/~bobpego/",
+    "homepage": "https://math.univ-cotedazur.fr/u/didierc/",
     "email": "didier.clamond@univ-cotedazur.fr",
     "academicTitle": "Professor",
     "profiles": {
@@ -2943,9 +2949,7 @@
       "source": "google_scholar",
       "scholar_id": "eqPVe9cAAAAJ"
     },
-    "researchInterests": [
-      "include"
-    ],
+    "researchInterests": [],
     "searchConfidence": 0.7999999999999999
   },
   {
@@ -2964,20 +2968,20 @@
     ],
     "institutionType": "research_institute",
     "researchGroup": "Laboratory for Solar Systems (L2S)",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "2661c6123fe32bbab73523f978dba883",
     "locationString": "Le Bourget-Du-Lac, France",
     "coordinates": {
       "lat": 45.6470041,
       "lng": 5.8595715
     },
-    "homepage": "https://homepages.tuni.fi/jaakko.peltonen/",
+    "homepage": null,
     "email": "benoit.colange@cea.fr",
     "academicTitle": null,
     "profiles": {
       "orcid": null,
       "google_scholar": null,
-      "researchgate": null,
+      "researchgate": "Benoit-Colange",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -3026,7 +3030,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Lorient, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3139,7 +3143,7 @@
       "DTS"
     ],
     "institutionType": "research_institute",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "81ad64e38443ec84d989d2a2b60cce91",
     "locationString": "Le Bourget-Du-Lac, France",
     "coordinates": {
@@ -3276,7 +3280,7 @@
     ],
     "institutionType": "university",
     "improvedLocationString": "Coventry, United Kingdom",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "93e6132ef2b529b74cd169cc68b66d57",
     "locationString": "Coventry, United Kingdom",
     "coordinates": {
@@ -3343,7 +3347,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Dublin, Ireland",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3397,7 +3401,7 @@
     "department": "Department of Mathematics",
     "institutionType": "university",
     "improvedLocationString": "Oslo, Norway",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "8980ba6dd85234886b077bbccca718eb",
     "locationString": "Oslo, Norway",
     "coordinates": {
@@ -3459,7 +3463,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Tromso, Norway",
         "ambiguousLocations": [],
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3508,8 +3512,8 @@
     "firstName": "Bahram",
     "lastName": "Djafari-Rouhani",
     "fullName": "Bahram Djafari-Rouhani",
-    "affiliation": "Institut d'\\'Electronique",
-    "university": "Institut d'\\'Electronique",
+    "affiliation": "Institut d'Électronique, de Microélectronique et de Nanotechnologie (IEMN)",
+    "university": "Institut d'Électronique, de Microélectronique et de Nanotechnologie (IEMN)",
     "city": "Lille",
     "country": "France",
     "llm_enhanced": true,
@@ -3517,10 +3521,10 @@
       "Bahram Djafari-Rouhani",
       "Djafari-Rouhani, Bahram"
     ],
-    "department": "Institut d'Électronique, de Microélectronique et Nanotechnologie",
+    "department": "Institut d'Électronique, de Microélectronique et de Nanotechnologie (IEMN)",
     "institutionType": "university",
     "improvedLocationString": "Lille, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "estimated_research_profile": {
       "likely_field": "Electronic Engineering/Nanophotonics",
       "likely_keywords": [
@@ -3540,13 +3544,13 @@
       "lat": 50.6365654,
       "lng": 3.0635282
     },
-    "homepage": "https://sciprofiles.com/profile/370681",
+    "homepage": "https://sciprofiles.com/profile/1161785",
     "email": "bahram.djafari-rouhani@univ-lille.fr",
-    "academicTitle": "Professor",
+    "academicTitle": "Emeritus Professor",
     "profiles": {
       "orcid": null,
       "google_scholar": "zo7pnNIAAAAJ",
-      "researchgate": null,
+      "researchgate": "B-Djafari-Rouhani",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -3603,7 +3607,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Ngaoundéré, Cameroon",
           "ambiguousLocation": false,
-          "locationConfidence": 1.0
+          "locationConfidence": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -3681,7 +3685,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Besançon, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3752,7 +3756,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Valladolid, Spain",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3826,7 +3830,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Arau, Malaysia",
         "ambiguousLocations": [],
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -3885,7 +3889,7 @@
     ],
     "department": "Mathematics, Physics and Electrical Engineering",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "estimated_research_profile": {
       "likely_field": "Applied Mathematics/Mathematical Physics",
       "likely_keywords": [
@@ -4019,7 +4023,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Toulouse, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4091,7 +4095,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Bandar-Abbas, Iran",
           "ambiguityNotes": null,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -4106,13 +4110,13 @@
       "lat": 27.1793466,
       "lng": 56.2781423
     },
-    "homepage": "https://www.lboro.ac.uk/departments/abce/staff/seyed-mehran-ahmadi/",
+    "homepage": "https://independent.academia.edu/parvanehfaridi",
     "email": null,
     "academicTitle": "Director",
     "profiles": {
       "orcid": null,
       "google_scholar": null,
-      "researchgate": null,
+      "researchgate": "Parvaneh-Faridi",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -4164,7 +4168,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Atlanta, United States",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4210,7 +4214,7 @@
     "lastName": "Fedotova",
     "fullName": "Zinaida Fedotova",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -4264,7 +4268,7 @@
     "department": "LITEN, DTS",
     "institutionType": "research_institute",
     "improvedLocationString": "Le Bourget-du-Lac, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "5829ec8be637faf8b7327fed7b1b6e3b",
     "locationString": "Le Bourget-Du-Lac, France",
     "coordinates": {
@@ -4333,7 +4337,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4403,7 +4407,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Nice, France",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -4478,7 +4482,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Kiev, Ukraine",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4552,7 +4556,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Nantes, France",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4673,7 +4677,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Prague, Czech Republic",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4721,7 +4725,7 @@
     "lastName": "Gisclon",
     "fullName": "Marguerite Gisclon",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -4732,7 +4736,7 @@
     "institutionType": "university",
     "researchGroup": "LAMA",
     "improvedLocationString": "Chambéry, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "17c29a3e735305cfdb8344bbe0e74d39",
     "locationString": "Chambéry, France",
     "coordinates": {
@@ -4777,7 +4781,7 @@
     ],
     "department": "Centre de Mathématiques et de Leurs Applications",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "732fdd9f02c532096512844d6f2e8dae",
     "locationString": "Saclay, France",
     "coordinates": {
@@ -4841,7 +4845,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Rouen, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4912,7 +4916,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Rome, Italy",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -4987,7 +4991,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Lille, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5041,7 +5045,7 @@
     ],
     "institutionType": "university",
     "researchGroup": "Laboratoire LOCIE UMR 5271",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "c86ab14e137de219bf5af2c0659d0084",
     "locationString": "Le Bourget-Du-Lac, France",
     "coordinates": {
@@ -5121,7 +5125,7 @@
     "lastName": "Gusev",
     "fullName": "Oleg Gusev",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -5130,7 +5134,7 @@
     ],
     "institutionType": "research_institute",
     "improvedLocationString": "Novosibirsk, Russia",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "department": "Institute of Computational Technologies",
     "_entry_hash": "2ca7c1b1b4c7ff8f3ee230edb05783df",
     "locationString": "Novosibirsk, Russia",
@@ -5175,7 +5179,7 @@
     ],
     "institutionType": "university",
     "improvedLocationString": "Boulder, Colorado, United States of America",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "6beb3bb059f5218158f7b54d066fe3c1",
     "locationString": "Boulder, United States of America",
     "coordinates": {
@@ -5224,7 +5228,7 @@
     "department": "Warwick Mathematics Institute",
     "institutionType": "university",
     "improvedLocationString": "Coventry, United Kingdom",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "8906fa94d77543f76deadd0ea32d3112",
     "locationString": "Coventry, United Kingdom",
     "coordinates": {
@@ -5295,7 +5299,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Compiègne, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5309,13 +5313,13 @@
       "lat": 49.4179497,
       "lng": 2.8263171
     },
-    "homepage": null,
+    "homepage": "https://ibrahimb.pers.utc.fr/",
     "email": "adnan.ibrahimbegovic@utc.fr",
     "academicTitle": "Professor",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0002-6502-0198",
       "google_scholar": "o9EDTUMAAAAJ",
-      "researchgate": null,
+      "researchgate": "Adnan-Ibrahimbegovic",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -5366,7 +5370,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Merced, California, United States",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5489,7 +5493,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Kajang, Malaysia",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -5565,7 +5569,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Abu Dhabi, United Arab Emirates",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5636,7 +5640,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Havre, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5705,7 +5709,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Fontenay-aux-Roses, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5753,8 +5757,8 @@
     "firstName": "Juliette",
     "lastName": "Jouhet",
     "fullName": "Juliette Jouhet",
-    "affiliation": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
-    "university": "Labotatoire Physiologie Cellulaire et Végétale (LPCV)",
+    "affiliation": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
+    "university": "Laboratoire Physiologie Cellulaire et Végétale (LPCV)",
     "city": "Grenoble",
     "country": "France",
     "llm_enhanced": true,
@@ -5767,10 +5771,10 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Labotatoire Physiologie Cellulaire et Végétale",
+        "affiliation": "Laboratoire Physiologie Cellulaire et Végétale",
         "university": null,
         "institutionType": "research_institute",
-        "department": "Labotatoire Physiologie Cellulaire et Végétale",
+        "department": "Laboratoire Physiologie Cellulaire et Végétale",
         "researchGroup": "LPCV",
         "parentInstitutions": [
           "CEA",
@@ -5786,7 +5790,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Grenoble, France",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5802,9 +5806,9 @@
     },
     "homepage": null,
     "email": "juliette.jouhet@cea.fr",
-    "academicTitle": "Professor",
+    "academicTitle": "Research Director (CNRS)",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0002-4402-2194",
       "google_scholar": "LwGqAiAAAAAJ",
       "researchgate": "Juliette-Jouhet-2",
       "linkedin": null,
@@ -5857,7 +5861,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -5926,7 +5930,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Lahat, Malaysia",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -6002,7 +6006,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Bergen, Norway",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -6127,7 +6131,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Heraklion, Greece",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -6202,7 +6206,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Brest, France",
           "ambiguousLocation": false,
-          "locationConfidence": 1.0
+          "locationConfidence": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -6273,7 +6277,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Tehran, Iran",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -6316,7 +6320,7 @@
     "lastName": "Khakimzyanov",
     "fullName": "Gayaz Khakimzyanov",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -6343,7 +6347,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Novosibirsk, Russia",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -6414,7 +6418,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Seri Iskandar, Malaysia",
           "ambiguousLocations": [],
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -6532,7 +6536,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Lisbon, Portugal",
           "ambiguousLocation": false,
-          "locationConfidence": 1.0
+          "locationConfidence": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -6601,7 +6605,7 @@
     "profiles": {},
     "academicMetrics": {},
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 106,
@@ -6636,7 +6640,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Košice, Slovak Republic",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -6695,7 +6699,7 @@
     "department": "Department of Mathematics",
     "institutionType": "university",
     "improvedLocationString": "Durgapur, India",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "744b8b11bdfabf9c77a0f0d1cdd2a61c",
     "locationString": "Durgapur, India",
     "coordinates": {
@@ -6744,7 +6748,7 @@
     "department": "Department of Applied Mathematics",
     "institutionType": "university",
     "improvedLocationString": "Nizhny Novgorod, Russia",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "50e92546fc14abb4e7ef0d06f9d4271e",
     "locationString": "Nizhniy Novgorod, Russia",
     "coordinates": {
@@ -6753,7 +6757,7 @@
     },
     "homepage": "https://lmnad.nntu.ru/en/profile/aa_kurkin/",
     "email": null,
-    "academicTitle": "Reader",
+    "academicTitle": "Professor",
     "profiles": {
       "orcid": null,
       "google_scholar": "M5w8eMoAAAAJ",
@@ -6781,7 +6785,7 @@
     "lastName": "Labart",
     "fullName": "Céline Labart",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -6796,7 +6800,7 @@
         },
         "affiliationDetails": {
           "affiliation": "Laboratoire de Mathématiques (LAMA)",
-          "university": "Université Savoie Mont Blanc",
+          "university": "University Savoie Mont Blanc",
           "institutionType": "university",
           "department": "Laboratoire de Mathématiques",
           "researchGroup": "LAMA"
@@ -6809,7 +6813,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Chambéry, France",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -6925,7 +6929,7 @@
     "profiles": {
       "orcid": null,
       "google_scholar": null,
-      "researchgate": "Christian-Lalanne",
+      "researchgate": null,
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -6938,12 +6942,7 @@
       "i10_index": null,
       "publications_count": null
     },
-    "researchInterests": [
-      "mechanical shock",
-      "vibration analysis",
-      "fatigue damage",
-      "mechanical systems"
-    ],
+    "researchInterests": [],
     "searchConfidence": 0.35
   },
   {
@@ -7053,7 +7052,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Institut de Mathématiques de Jussieu, Paris, France",
           "ambiguousLocation": false,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -7123,7 +7122,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Amiens, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7143,7 +7142,7 @@
     "profiles": {},
     "academicMetrics": {},
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 115,
@@ -7178,7 +7177,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocations": [],
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7192,15 +7191,15 @@
       "lat": 45.6470041,
       "lng": 5.8595715
     },
-    "homepage": "https://homepages.tuni.fi/jaakko.peltonen/",
+    "homepage": "https://liten.cea.fr/cea-tech/liten/english/Pages/CEA-Liten/HDR/LESPINATS-Sylvain.aspx",
     "email": null,
-    "academicTitle": "Professor",
+    "academicTitle": "Senior Expert",
     "profiles": {
       "orcid": "0000-0003-1804-0222",
       "google_scholar": "u9INWrGOrZQC",
       "researchgate": "Sylvain-Lespinats",
-      "linkedin": "arnaud-revel",
-      "github": "nd7141",
+      "linkedin": null,
+      "github": null,
       "twitter": null,
       "scopus": null,
       "loop": null
@@ -7213,7 +7212,12 @@
       "source": "google_scholar",
       "scholar_id": "u9INWrGOrZQC"
     },
-    "researchInterests": [],
+    "researchInterests": [
+      "data analysis",
+      "visual analytics",
+      "dimension reduction",
+      "photovoltaic forecasting"
+    ],
     "searchConfidence": 0.7500000000000001
   },
   {
@@ -7249,7 +7253,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Wellington, New Zealand",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": true,
@@ -7322,7 +7326,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Novosibirsk, Russia",
           "ambiguousLocation": false,
-          "locationConfidence": 1.0
+          "locationConfidence": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -7397,7 +7401,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Casablanca, Morocco",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7468,11 +7472,11 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Dublin, Ireland",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
-        "isFormerAffiliation": true,
-        "academicTitle": null,
+        "isFormerAffiliation": false,
+        "academicTitle": "Novel Technologies Lead",
         "specialNotes": null
       }
     },
@@ -7482,13 +7486,13 @@
       "lat": 53.3493795,
       "lng": -6.2605593
     },
-    "homepage": "https://www.highperformr.ai/people/michaellysaght",
+    "homepage": null,
     "email": null,
-    "academicTitle": "Professor",
+    "academicTitle": "Novel Technologies Lead",
     "profiles": {
       "orcid": null,
-      "google_scholar": "VEcSn7IAAAAJ",
-      "researchgate": null,
+      "google_scholar": "M4qjmaQAAAAJ",
+      "researchgate": "Michael-Lysaght",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -7504,14 +7508,15 @@
       "scholar_id": "VEcSn7IAAAAJ"
     },
     "researchInterests": [],
-    "searchConfidence": 0.55
+    "searchConfidence": 0.55,
+    "isFormerAffiliation": false
   },
   {
     "id": 120,
     "firstName": "Affiani",
     "lastName": "Machmudah",
     "fullName": "Affiani Machmudah",
-    "affiliation": "Faculty of Advance Technology and Multidiscipline",
+    "affiliation": "Faculty of Advanced Technology and Multidiscipline",
     "university": "Universitas Airlangga",
     "city": "Surabaya",
     "country": "Indonesia",
@@ -7539,7 +7544,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Surabaya, Indonesia",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7550,17 +7555,17 @@
     "_entry_hash": "a764eb1cd9250f471f6971d7d1ab41c0",
     "locationString": "Surabaya, Indonesia",
     "coordinates": {
-      "lat": -7.2462836,
-      "lng": 112.7377674
+      "lat": -7.2575,
+      "lng": 112.7521
     },
-    "homepage": "https://www.nottingham.ac.uk/engineering/people/sobia.qazi",
+    "homepage": "https://scholar.unair.ac.id/en/persons/affiani-machmudah-3/",
     "email": "mahmudis@ucsiuniversity.edu.my",
     "academicTitle": "Researcher at Badan Riset dan Inovasi Nasional (BRIN)",
     "profiles": {
       "orcid": null,
       "google_scholar": "fbV_iscAAAAJ",
       "researchgate": null,
-      "linkedin": null,
+      "linkedin": "affiani-machmudah-87b316379",
       "github": null,
       "twitter": null,
       "scopus": null,
@@ -7615,7 +7620,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Havre, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7629,7 +7634,7 @@
       "lat": 49.4938975,
       "lng": 0.1079732
     },
-    "homepage": "https://sciprofiles.com/profile/2674070?utm_source=mdpi.com&utm_medium=website&utm_campaign=avatar_name",
+    "homepage": "https://www.lomc.fr/spip.php?article79",
     "email": null,
     "academicTitle": "Professor",
     "profiles": {
@@ -7676,7 +7681,7 @@
       "lat": 27.1793466,
       "lng": 56.2781423
     },
-    "homepage": "https://www.lboro.ac.uk/departments/abce/staff/seyed-mehran-ahmadi/",
+    "homepage": null,
     "email": "mehdi.masoodi@gmail.com",
     "academicTitle": "Professor",
     "profiles": {
@@ -7737,7 +7742,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Caen, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7806,7 +7811,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Curitiba, Brazil",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7879,7 +7884,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -7952,7 +7957,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Bath, United Kingdom",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8021,7 +8026,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Wellington, New Zealand",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8096,7 +8101,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Howrah, West Bengal, India",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8267,7 +8272,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Kajang, Malaysia",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8342,7 +8347,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Shah Alam, Malaysia",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8412,7 +8417,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Tehran, Iran",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8531,7 +8536,7 @@
       },
       "affiliationDetails": {
         "affiliation": "Laboratoire Interuniversitaire de Biologie de la Motricité (LIBM)",
-        "university": "Université Savoie Mont Blanc",
+        "university": "University Savoie Mont Blanc",
         "institutionType": "university",
         "department": null,
         "researchGroup": "Laboratoire Interuniversitaire de Biologie de la Motricité (LIBM)"
@@ -8544,7 +8549,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8588,7 +8593,7 @@
     "lastName": "Mukherjee",
     "fullName": "Srijani Mukherjee",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -8601,8 +8606,8 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Laboratoire de Mathématiques (LAMA), Université Savoie Mont Blanc",
-        "university": "Université Savoie Mont Blanc",
+        "affiliation": "Laboratoire de Mathématiques (LAMA), University Savoie Mont Blanc",
+        "university": "University Savoie Mont Blanc",
         "institutionType": "university",
         "department": "Laboratoire de Mathématiques",
         "researchGroup": "LAMA"
@@ -8615,7 +8620,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8631,12 +8636,12 @@
     },
     "homepage": null,
     "email": "srijani@tamu.edu",
-    "academicTitle": "Research Scientist",
+    "academicTitle": "PhD candidate",
     "profiles": {
       "orcid": null,
-      "google_scholar": null,
+      "google_scholar": "dnO6hUsAAAAJ",
       "researchgate": "Srijani-Mukherjee-2",
-      "linkedin": null,
+      "linkedin": "connect2mukherjees",
       "github": null,
       "twitter": null,
       "scopus": null,
@@ -8684,7 +8689,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Bilbao, Spain",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8753,7 +8758,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8767,13 +8772,13 @@
       "lat": 45.6470041,
       "lng": 5.8595715
     },
-    "homepage": "https://homepages.tuni.fi/jaakko.peltonen/",
+    "homepage": null,
     "email": null,
     "academicTitle": "PhD candidate",
     "profiles": {
       "orcid": null,
       "google_scholar": null,
-      "researchgate": null,
+      "researchgate": "Sorina-Mustatea",
       "linkedin": "sorina-mustatea",
       "github": null,
       "twitter": null,
@@ -8823,7 +8828,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Sidi Bel Abbes, Algeria",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -8942,7 +8947,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Dalian, China",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9017,7 +9022,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9141,7 +9146,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Melbourne, Australia",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9210,7 +9215,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocations": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9281,7 +9286,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Durian Tunggal, Malaysia",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9334,7 +9339,7 @@
     ],
     "institutionType": "research_institute",
     "improvedLocationString": "Balasore, India",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "6bd12b6494ae5cada23e665ce7a4ee05",
     "locationString": "Balasore, India",
     "coordinates": {
@@ -9401,7 +9406,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Wellington, New Zealand",
           "ambiguousLocation": false,
-          "locationConfidenceScore": 1.0
+          "locationConfidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -9489,12 +9494,12 @@
       "lat": 40.4416941,
       "lng": -79.9900861
     },
-    "homepage": "https://www.cmu.edu/math/people/faculty/iyer.html",
+    "homepage": "https://www.math.cmu.edu/~bobpego/",
     "email": "rpego@cmu.edu",
     "academicTitle": "Professor",
     "profiles": {
       "orcid": null,
-      "google_scholar": null,
+      "google_scholar": "neJ3NIUAAAAJ",
       "researchgate": null,
       "linkedin": null,
       "github": null,
@@ -9544,7 +9549,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Nizhny Novgorod, Russia",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9605,11 +9610,11 @@
       "lat": 61.4980214,
       "lng": 23.7603118
     },
-    "homepage": "https://homepages.tuni.fi/jaakko.peltonen/",
-    "email": "jaakko.peltonen@hut.fi",
+    "homepage": "https://www.tuni.fi/en/people/jaakko-peltonen/",
+    "email": "jaakko.peltonen@tuni.fi",
     "academicTitle": "Professor",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0003-3485-8585",
       "google_scholar": "WFYU6DkAAAAJ",
       "researchgate": null,
       "linkedin": null,
@@ -9639,8 +9644,8 @@
     "firstName": "Yan",
     "lastName": "Pennec",
     "fullName": "Yan Pennec",
-    "affiliation": "Institut d'\\'Electronique",
-    "university": "Institut d'\\'Electronique",
+    "affiliation": "Institut d'Électronique, de Microélectronique et de Nanotechnologie (IEMN)",
+    "university": "Institut d'Électronique, de Microélectronique et de Nanotechnologie (IEMN)",
     "city": "Lille",
     "country": "France",
     "llm_enhanced": true,
@@ -9659,13 +9664,13 @@
       "lat": 50.6365654,
       "lng": 3.0635282
     },
-    "homepage": "https://sciprofiles.com/profile/370681",
+    "homepage": "https://sciprofiles.com/profile/1112141",
     "email": "yan.pennec@univ-lille.fr",
     "academicTitle": "Professor",
     "profiles": {
       "orcid": null,
       "google_scholar": "8SG0Rc8AAAAJ",
-      "researchgate": null,
+      "researchgate": "Y-Pennec",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -9722,7 +9727,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Montpellier, France",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -9782,7 +9787,7 @@
       "Ile-de-France"
     ],
     "improvedLocationString": "Paris, France",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "isFormerAffiliation": true,
     "_entry_hash": "e125d2e879fbba94ad5e4bc1a1b94ec9",
     "locationString": "Paris, France",
@@ -9829,7 +9834,7 @@
     ],
     "department": "Department of Physics, Mathematics and Computer Science",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "8459b006fd31ae71dd92e51a1389efb0",
     "locationString": "Krakow, Poland",
     "coordinates": {
@@ -9875,7 +9880,7 @@
     ],
     "department": "Department of Applied Mathematics",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "242ee253e004867cfb059ea63a25aebd",
     "locationString": "Krakow, Poland",
     "coordinates": {
@@ -9902,7 +9907,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 157,
@@ -9937,7 +9942,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Lviv, Ukraine",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -10004,14 +10009,14 @@
       "lat": 40.4416941,
       "lng": -79.9900861
     },
-    "homepage": "https://www.math.cmu.edu/~bobpego/",
+    "homepage": null,
     "email": "yue.pu@graduateinstitute.ch",
-    "academicTitle": "PhD Student",
+    "academicTitle": null,
     "profiles": {
       "orcid": null,
       "google_scholar": null,
       "researchgate": null,
-      "linkedin": null,
+      "linkedin": "yue-pu-29844521",
       "github": null,
       "twitter": null,
       "scopus": null,
@@ -10023,9 +10028,7 @@
       "i10_index": null,
       "publications_count": null
     },
-    "researchInterests": [
-      "include"
-    ],
+    "researchInterests": [],
     "searchConfidence": 0.7
   },
   {
@@ -10044,7 +10047,7 @@
     "department": "Department of Foundation Engineering and Physical Science",
     "institutionType": "university",
     "improvedLocationString": "Nottingham, United Kingdom",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "9e0a26beaa58885f1a65db04c10deadd",
     "locationString": "Nottingham, United Kingdom",
     "coordinates": {
@@ -10106,7 +10109,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Perth, Australia",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": true,
@@ -10183,7 +10186,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Bangi, Malaysia",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -10260,7 +10263,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -10278,7 +10281,7 @@
     "email": "william.rapuc@univ-smb.fr",
     "academicTitle": "Postdoctoral",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0001-8258-4545",
       "google_scholar": "AJYBYW0AAAAJ",
       "researchgate": "William-Rapuc",
       "linkedin": null,
@@ -10381,7 +10384,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Loughborough, United Kingdom",
           "ambiguityNotes": null,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -10454,7 +10457,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Nizhniy Novgorod, Russia",
           "ambiguousLocations": [],
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -10624,7 +10627,7 @@
       "enhancedLocationData": {
         "suggestedLocation": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -10694,7 +10697,7 @@
         "enhancedLocationData": {
           "suggestedLocationString": "Fairbanks, Alaska, United States of America",
           "ambiguityNotes": null,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -10749,7 +10752,7 @@
     ],
     "institutionType": "university",
     "improvedLocationString": "Almaty, Kazakhstan",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "16115eb76096943e4a68605aa0fcd23f",
     "locationString": "Almaty, Kazakhstan",
     "coordinates": {
@@ -10811,7 +10814,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chambéry, France",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -10829,7 +10832,7 @@
     "email": "pierre.sabatier@univ-smb.fr",
     "academicTitle": "Lecturer",
     "profiles": {
-      "orcid": null,
+      "orcid": "0000-0002-9620-1514",
       "google_scholar": "Tt9_KS4AAAAJ",
       "researchgate": null,
       "linkedin": null,
@@ -10916,7 +10919,7 @@
     ],
     "institutionType": "university",
     "researchGroup": "LIBM",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "e3483c0ac9a8e44dba49c1a9776f1dfa",
     "locationString": "Chambéry, France",
     "coordinates": {
@@ -10982,7 +10985,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "National Institute of Technology, Durgapur, India",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11045,7 +11048,7 @@
     },
     "homepage": null,
     "email": "gerard.sauce@unice.fr",
-    "academicTitle": "Lecturer",
+    "academicTitle": "Maître de Conférences (HDR)",
     "profiles": {
       "orcid": null,
       "google_scholar": null,
@@ -11098,7 +11101,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Abu Dhabi, United Arab Emirates",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11172,7 +11175,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Kyiv, Ukraine",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11207,7 +11210,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 178,
@@ -11242,7 +11245,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Nizhny Novgorod, Russia",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": true,
@@ -11276,7 +11279,7 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.0
+    "searchConfidence": 0
   },
   {
     "id": 179,
@@ -11311,7 +11314,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chennai, India",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11370,7 +11373,7 @@
     "department": "Department of Geophysics",
     "institutionType": "university",
     "improvedLocationString": "Tehran, Iran",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "74c584fee7e2e7f18b3de4647c0c1f46",
     "locationString": "Tehran, Iran",
     "coordinates": {
@@ -11407,7 +11410,7 @@
     "lastName": "Shokin",
     "fullName": "Yuri Shokin",
     "affiliation": "Institute of Computational Technologies",
-    "university": "Institute of Computational Technologies Institute of Computational Technologies",
+    "university": "Institute of Computational Technologies",
     "city": "Novosibirsk",
     "country": "Russia",
     "llm_enhanced": true,
@@ -11434,7 +11437,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Novosibirsk, Russia",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11449,7 +11452,7 @@
       "lat": 55.0288307,
       "lng": 82.9226887
     },
-    "homepage": "https://www.hlrs.de/people/michael-resch-cv",
+    "homepage": "https://www.nsc.liu.se/~boein/f77to90/yurij.html",
     "email": null,
     "academicTitle": "Director",
     "profiles": {
@@ -11459,7 +11462,7 @@
       "linkedin": null,
       "github": null,
       "twitter": null,
-      "scopus": null,
+      "scopus": "7003470964",
       "loop": null
     },
     "academicMetrics": {
@@ -11476,10 +11479,10 @@
     "firstName": "Nina",
     "lastName": "Shokina",
     "fullName": "Nina Shokina",
-    "affiliation": "Rechenzentrum",
-    "university": "Albert-Ludwigs-Universität Freiburg",
-    "city": "Freiburg",
-    "country": "Germany",
+    "affiliation": "Institute of Chemistry and Processes for Energy, Environment and Health (ICPEES)",
+    "university": "Institute of Chemistry and Processes for Energy, Environment and Health (ICPEES)",
+    "city": "Strasbourg",
+    "country": "France",
     "llm_enhanced": true,
     "collaborator": {
       "nameInformation": {
@@ -11504,7 +11507,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Freiburg, Germany",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11513,14 +11516,14 @@
       }
     },
     "_entry_hash": "e7a25ac7179d081b04b70bc609d55b3a",
-    "locationString": "Freiburg, Germany",
+    "locationString": "Strasbourg, France",
     "coordinates": {
-      "lat": 47.9960901,
-      "lng": 7.8494005
+      "lat": 48.5734,
+      "lng": 7.7521
     },
-    "homepage": "https://www.hlrs.de/people/michael-resch-cv",
+    "homepage": null,
     "email": null,
-    "academicTitle": "Professor",
+    "academicTitle": "CFD Engineer",
     "profiles": {
       "orcid": null,
       "google_scholar": "HZ5qA3sAAAAJ",
@@ -11559,7 +11562,7 @@
     "department": "Institute of Geophysics",
     "institutionType": "university",
     "improvedLocationString": "Tehran, Iran",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "6abd6bac2cc0687e949f114cabe973cc",
     "locationString": "Tehran, Iran",
     "coordinates": {
@@ -11625,7 +11628,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "UPV/EHU, Leioa, Bilbao, Spain",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11696,7 +11699,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Vaulx-en-Velin, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -11842,7 +11845,7 @@
     ],
     "department": "Mathematics Department",
     "institutionType": "university",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "_entry_hash": "99acbf2819146859da1e8ef4e4557ba4",
     "locationString": "Abu Dhabi, United Arab Emirates",
     "coordinates": {
@@ -11957,7 +11960,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Abu Dhabi, United Arab Emirates",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12034,7 +12037,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Linz, Austria",
           "ambiguousLocation": false,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -12110,7 +12113,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Tromsø, Norway",
         "isAmbiguous": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12181,7 +12184,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Le Bourget-du-Lac, France",
         "ambiguousLocation": false,
-        "locationConfidenceScore": 1.0
+        "locationConfidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12197,12 +12200,12 @@
     },
     "homepage": null,
     "email": "ioannis.tsanakas@cea.fr",
-    "academicTitle": "Professor",
+    "academicTitle": "R&D Project Manager / Senior Researcher",
     "profiles": {
       "orcid": "0000-0002-8230-4635",
-      "google_scholar": null,
-      "researchgate": null,
-      "linkedin": null,
+      "google_scholar": "iAnYlPwAAAAJ",
+      "researchgate": "Ioannis-john-Tsanakas",
+      "linkedin": "gtsanakas",
       "github": null,
       "twitter": null,
       "scopus": null,
@@ -12215,7 +12218,8 @@
       "publications_count": null
     },
     "researchInterests": [],
-    "searchConfidence": 0.35
+    "searchConfidence": 0.35,
+    "department": "Département Technologies Solaires (DTS)"
   },
   {
     "id": 194,
@@ -12313,7 +12317,7 @@
         },
         "affiliationDetails": {
           "affiliation": "Laboratoire Interuniversitaire de Biologie de la Motricité",
-          "university": "Université Savoie Mont Blanc",
+          "university": "University Savoie Mont Blanc",
           "institutionType": "university",
           "department": null,
           "researchGroup": "LIBM"
@@ -12326,7 +12330,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Chambéry, France",
           "ambiguousLocation": false,
-          "confidenceScore": 1.0
+          "confidenceScore": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -12369,7 +12373,7 @@
     "lastName": "Verger-Gaugry",
     "fullName": "Jean-Louis Verger-Gaugry",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -12384,8 +12388,8 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Laboratoire de Mathématiques (LAMA), Université Savoie Mont Blanc",
-        "university": "Université Savoie Mont Blanc",
+        "affiliation": "Laboratoire de Mathématiques (LAMA), University Savoie Mont Blanc",
+        "university": "University Savoie Mont Blanc",
         "institutionType": "university",
         "department": "Laboratoire de Mathématiques",
         "researchGroup": "LAMA"
@@ -12398,7 +12402,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Chambéry, France",
         "ambiguousLocation": false,
-        "locationConfidence": 1.0
+        "locationConfidence": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12450,7 +12454,7 @@
     "department": "School of Mathematical Sciences",
     "institutionType": "university",
     "alternateLocations": "(formerly at) School of Mathematical Sciences, University College Dublin, Dublin, Ireland",
-    "locationConfidence": 1.0,
+    "locationConfidence": 1,
     "isFormerAffiliation": true,
     "_entry_hash": "3a08652df59efa9e668ef269ac947264",
     "locationString": "Dublin, Ireland",
@@ -12492,7 +12496,7 @@
     "lastName": "Vuillon",
     "fullName": "Laurent Vuillon",
     "affiliation": "Laboratoire de Mathématiques (LAMA)",
-    "university": "Université Savoie Mont Blanc",
+    "university": "University Savoie Mont Blanc",
     "city": "Chambéry",
     "country": "France",
     "llm_enhanced": true,
@@ -12505,8 +12509,8 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Laboratoire de Mathématiques (LAMA), Université Savoie Mont Blanc",
-        "university": "Université Savoie Mont Blanc",
+        "affiliation": "Laboratoire de Mathématiques (LAMA), University Savoie Mont Blanc",
+        "university": "University Savoie Mont Blanc",
         "institutionType": "university",
         "department": "Laboratoire de Mathématiques",
         "researchGroup": "LAMA"
@@ -12519,7 +12523,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Chambéry, France",
         "ambiguityNotes": null,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12593,7 +12597,7 @@
       "enhancedLocationData": {
         "suggestedLocationString": "Kuala Lumpur, Malaysia",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12714,9 +12718,9 @@
     "firstName": "Muhammad Naveed",
     "lastName": "Zafar",
     "fullName": "Muhammad Naveed Zafar",
-    "affiliation": "Laboratoire Environnements",
-    "university": "University Savoie Mont Blanc",
-    "city": "Chambéry",
+    "affiliation": "Institut français de recherche pour l'exploitation de la mer",
+    "university": "Ifremer",
+    "city": "Brest",
     "country": "France",
     "llm_enhanced": true,
     "collaborator": {
@@ -12730,40 +12734,40 @@
         ]
       },
       "affiliationDetails": {
-        "affiliation": "Laboratoire Environnements, Dynamiques et Territoires de Montagne (EDYTEM)",
-        "university": "University Savoie Mont Blanc",
-        "institutionType": "university",
+        "affiliation": "Institut français de recherche pour l'exploitation de la mer",
+        "university": "Ifremer",
+        "institutionType": "institute",
         "department": null,
-        "researchGroup": "Laboratoire Environnements, Dynamiques et Territoires de Montagne (EDYTEM)"
+        "researchGroup": null
       },
       "locationInformation": {
-        "city": "Chambéry",
+        "city": "Brest",
         "country": "France",
         "alternateLocations": null
       },
       "enhancedLocationData": {
-        "improvedLocationString": "Chambéry, France",
+        "improvedLocationString": "Brest, France",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
-        "academicTitle": null,
+        "academicTitle": "Researcher",
         "specialNotes": null
       }
     },
     "_entry_hash": "95d0123db5520bd6f4221b7e69506031",
-    "locationString": "Chambéry, France",
+    "locationString": "Brest, France",
     "coordinates": {
-      "lat": 45.5662672,
-      "lng": 5.9203636
+      "lat": 48.3912324,
+      "lng": -4.4851141
     },
-    "homepage": "https://uog.edu.pk/faculty/cuv57cea53bd195a/muhammad-nadeem-zafar",
-    "email": "muhammad-naveed.zafar@univ-smb.fr",
-    "academicTitle": "Director",
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Researcher",
     "profiles": {
-      "orcid": "0000-0002-9620-1514",
-      "google_scholar": "wqDio3sAAAAJ",
+      "orcid": "0009-0005-7430-0123",
+      "google_scholar": null,
       "researchgate": "Muhammad-Naveed-Zafar-3",
       "linkedin": "muhammadnaveedzafar",
       "github": null,
@@ -12775,9 +12779,7 @@
       "h_index": null,
       "citations": null,
       "i10_index": null,
-      "publications_count": null,
-      "source": "google_scholar",
-      "scholar_id": "wqDio3sAAAAJ"
+      "publications_count": null
     },
     "researchInterests": [],
     "searchConfidence": 0.9
@@ -12816,7 +12818,7 @@
         "enhancedLocationData": {
           "improvedLocationString": "Bilbao, Spain",
           "ambiguousLocation": false,
-          "locationConfidence": 1.0
+          "locationConfidence": 1
         },
         "additionalContext": {
           "isFormerAffiliation": false,
@@ -12831,13 +12833,13 @@
       "lat": 43.2630018,
       "lng": -2.9350039
     },
-    "homepage": "https://www.cmu.edu/math/people/faculty/iyer.html",
+    "homepage": "https://sites.google.com/site/adzarnescu/home",
     "email": "zarnescu@maths.ox.ac.uk",
     "academicTitle": "Professor",
     "profiles": {
       "orcid": null,
-      "google_scholar": null,
-      "researchgate": null,
+      "google_scholar": "d9hCt_YAAAAJ",
+      "researchgate": "Arghir-Zarnescu",
       "linkedin": null,
       "github": null,
       "twitter": null,
@@ -12889,7 +12891,7 @@
       "enhancedLocationData": {
         "improvedLocationString": "Almaty, Kazakhstan",
         "ambiguousLocation": false,
-        "confidenceScore": 1.0
+        "confidenceScore": 1
       },
       "additionalContext": {
         "isFormerAffiliation": false,
@@ -12984,5 +12986,886 @@
     },
     "researchInterests": [],
     "searchConfidence": 0.5
+  },
+  {
+    "id": 205,
+    "firstName": "Shanshan",
+    "lastName": "Xu",
+    "fullName": "Shanshan Xu",
+    "affiliation": "School of Mathematical Sciences",
+    "university": "University College Dublin",
+    "city": "Dublin",
+    "country": "Ireland",
+    "department": "School of Mathematical Sciences",
+    "institutionType": "university",
+    "isFormerAffiliation": true,
+    "_entry_hash": "63b6a5d6bc504a1bc2f95fe1f064bbf2",
+    "locationString": "Dublin, Ireland",
+    "coordinates": {
+      "lat": 53.3493795,
+      "lng": -6.2605593
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 206,
+    "firstName": "Yannick",
+    "lastName": "Meyapin",
+    "fullName": "Yannick Meyapin",
+    "affiliation": "Laboratoire de Mathématiques (LAMA)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "department": "Laboratoire de Mathématiques",
+    "researchGroup": "LAMA",
+    "institutionType": "university",
+    "isFormerAffiliation": true,
+    "_entry_hash": "8cddc7d8c5dc6436b0b9e8fe966bb8ca",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 207,
+    "firstName": "Xavier",
+    "lastName": "Gardeil",
+    "fullName": "Xavier Gardeil",
+    "affiliation": "Laboratoire de Mathématiques (LAMA)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "department": "Laboratoire de Mathématiques",
+    "researchGroup": "LAMA",
+    "institutionType": "university",
+    "isFormerAffiliation": true,
+    "_entry_hash": "1f93d1781840184acaa379b3572fb3a1",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": "Xavier_Gardeil",
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 208,
+    "firstName": "Jia-Xin",
+    "lastName": "Peng",
+    "fullName": "Jia-Xin Peng",
+    "affiliation": "School of Physics and Technology",
+    "university": "Nantong University",
+    "city": "Nantong",
+    "country": "China",
+    "_entry_hash": "b8b9ab3b86affe6186f2ab27345e9cff",
+    "locationString": "Nantong, China",
+    "coordinates": {
+      "lat": 31.9829,
+      "lng": 120.8946
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Lecturer",
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": "Jia-Xin-Peng",
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [
+      "optomechanics",
+      "parameter estimation",
+      "quantum optics"
+    ],
+    "searchConfidence": 1
+  },
+  {
+    "id": 209,
+    "firstName": "Christian G.",
+    "lastName": "Boehmer",
+    "fullName": "Christian G. Boehmer",
+    "affiliation": "Department of Mathematics",
+    "university": "University College London",
+    "city": "London",
+    "country": "United Kingdom",
+    "_entry_hash": "0574ecc309614cda740ea3f5113c0ffb",
+    "locationString": "London, United Kingdom",
+    "coordinates": {
+      "lat": 51.5246,
+      "lng": -0.134
+    },
+    "homepage": "https://profiles.ucl.ac.uk/7350-christian-boehmer",
+    "email": "c.boehmer@ucl.ac.uk",
+    "academicTitle": "Professor",
+    "profiles": {
+      "orcid": "0000-0002-9066-5967",
+      "google_scholar": "YlZYTHsAAAAJ",
+      "researchgate": null,
+      "linkedin": "christian-boehmer-51b97521",
+      "github": null,
+      "twitter": null,
+      "scopus": "56247935800",
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1,
+    "nameVariants": [
+      "Christian Böhmer",
+      "C. Boehmer"
+    ]
+  },
+  {
+    "id": 210,
+    "firstName": "Fabio",
+    "lastName": "Scardigli",
+    "fullName": "Fabio Scardigli",
+    "affiliation": "Dipartimento di Matematica",
+    "university": "Politecnico di Milano",
+    "city": "Milan",
+    "country": "Italy",
+    "_entry_hash": "0b35fcc0172625a6f1876a2d20a4819c",
+    "locationString": "Milan, Italy",
+    "coordinates": {
+      "lat": 45.4781,
+      "lng": 9.2297
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0002-9415-3256",
+      "google_scholar": "YPGFV8MAAAAJ",
+      "researchgate": "Fabio-Scardigli",
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 211,
+    "firstName": "M. Khawariz",
+    "lastName": "Andaristiyan",
+    "fullName": "M. Khawariz Andaristiyan",
+    "affiliation": "Research Center for Satellite Technology",
+    "university": "National Research and Innovation Agency (BRIN)",
+    "city": "Bogor",
+    "country": "Indonesia",
+    "_entry_hash": "debfed21315419547a31da9584850734",
+    "locationString": "Bogor, Indonesia",
+    "coordinates": {
+      "lat": -6.5971,
+      "lng": 106.806
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 212,
+    "firstName": "Ridanto Eko",
+    "lastName": "Poetro",
+    "fullName": "Ridanto Eko Poetro",
+    "affiliation": "Faculty of Mechanical and Aerospace Engineering",
+    "university": "Institut Teknologi Bandung",
+    "city": "Bandung",
+    "country": "Indonesia",
+    "_entry_hash": "a13075559acbe57157b75dddb9a89b9f",
+    "locationString": "Bandung, Indonesia",
+    "coordinates": {
+      "lat": -6.8915,
+      "lng": 107.6107
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 213,
+    "firstName": "Wahyudi",
+    "lastName": "Hasbi",
+    "fullName": "Wahyudi Hasbi",
+    "affiliation": "Research Center for Satellite Technology",
+    "university": "National Research and Innovation Agency (BRIN)",
+    "city": "Bogor",
+    "country": "Indonesia",
+    "_entry_hash": "ecb5598d5a8b84d1bdf78ae41026bc7b",
+    "locationString": "Bogor, Indonesia",
+    "coordinates": {
+      "lat": -6.5971,
+      "lng": 106.806
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 214,
+    "firstName": "Raphaël",
+    "lastName": "Paris",
+    "fullName": "Raphaël Paris",
+    "affiliation": "Laboratoire Magmas et Volcans",
+    "university": "Université Clermont Auvergne",
+    "city": "Clermont-Ferrand",
+    "country": "France",
+    "_entry_hash": "458af605aa1a60771e37c33e44357b7a",
+    "locationString": "Clermont-Ferrand, France",
+    "coordinates": {
+      "lat": 45.7772,
+      "lng": 3.087
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0003-4569-5187",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 215,
+    "firstName": "Renaldo",
+    "lastName": "Gastineau",
+    "fullName": "Renaldo Gastineau",
+    "affiliation": "Laboratoire Environnements, Dynamiques et Territoires de Montagne (EDYTEM)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "_entry_hash": "944ff6483b18bf06450454f18e6bc5b8",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 216,
+    "firstName": "Julia",
+    "lastName": "De Sigoyer",
+    "fullName": "Julia De Sigoyer",
+    "affiliation": "IFSTTAR",
+    "university": "Université Grenoble Alpes",
+    "city": "Saint-Martin-d'Hères",
+    "country": "France",
+    "_entry_hash": "397d7faadf39cadfec1094c8068fdd1f",
+    "locationString": "Saint-Martin-d'Hères, France",
+    "coordinates": {
+      "lat": 45.1836683,
+      "lng": 5.75448
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0003-2559-985X",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 217,
+    "firstName": "Edward",
+    "lastName": "Duarte",
+    "fullName": "Edward Duarte",
+    "affiliation": "Laboratoire Environnements, Dynamiques et Territoires de Montagne (EDYTEM)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "_entry_hash": "d7c05183996bc299b2544791f3f46d57",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0001-8788-909X",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 218,
+    "firstName": "Nur Deniz",
+    "lastName": "Ünsal",
+    "fullName": "Nur Deniz Ünsal",
+    "affiliation": "Fen-Edebiyat Fakültesi, Arkeoloji Bölümü",
+    "university": "Bursa Uludağ Üniversitesi",
+    "city": "Bursa",
+    "country": "Türkiye",
+    "_entry_hash": "c6886d8e2362b6738d9ed4c0d562fba9",
+    "locationString": "Bursa, Türkiye",
+    "coordinates": {
+      "lat": 40.2273,
+      "lng": 28.8636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0002-6798-6551",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 219,
+    "firstName": "Nicolas",
+    "lastName": "Harrichhausen",
+    "fullName": "Nicolas Harrichhausen",
+    "affiliation": "IFSTTAR",
+    "university": "Université Grenoble Alpes",
+    "city": "Saint-Martin-d'Hères",
+    "country": "France",
+    "_entry_hash": "cef12727389388592e3b061c21308e32",
+    "locationString": "Saint-Martin-d'Hères, France",
+    "coordinates": {
+      "lat": 45.1836683,
+      "lng": 5.75448
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0001-8953-4292",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 220,
+    "firstName": "Simon",
+    "lastName": "Falvard",
+    "fullName": "Simon Falvard",
+    "affiliation": "Laboratoire Magmas et Volcans",
+    "university": "Université Clermont Auvergne",
+    "city": "Clermont-Ferrand",
+    "country": "France",
+    "_entry_hash": "39877cc5927a77aeb19c5c3ff8d2a5d6",
+    "locationString": "Clermont-Ferrand, France",
+    "coordinates": {
+      "lat": 45.7772,
+      "lng": 3.087
+    },
+    "homepage": null,
+    "email": "simon.falvard@uca.fr",
+    "academicTitle": "Ingénieur de recherche",
+    "profiles": {
+      "orcid": "0000-0003-2285-9652",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 221,
+    "firstName": "Mustafa",
+    "lastName": "Şahin",
+    "fullName": "Mustafa Şahin",
+    "affiliation": "Fen-Edebiyat Fakültesi, Arkeoloji Bölümü",
+    "university": "Bursa Uludağ Üniversitesi",
+    "city": "Bursa",
+    "country": "Türkiye",
+    "_entry_hash": "6316e0e511e464eae348d61a9b970d5b",
+    "locationString": "Bursa, Türkiye",
+    "coordinates": {
+      "lat": 40.2273,
+      "lng": 28.8636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0001-5153-1918",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 222,
+    "firstName": "Duy Long",
+    "lastName": "Ha",
+    "fullName": "Duy Long Ha",
+    "affiliation": "Energy Pool",
+    "university": "Energy Pool",
+    "city": "Le Bourget-du-Lac",
+    "country": "France",
+    "_entry_hash": "681dd0dc46ae78899257b215946ae4c5",
+    "locationString": "Le Bourget-du-Lac, France",
+    "coordinates": {
+      "lat": 45.6456,
+      "lng": 5.8591
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Expert Senior, Flexibility",
+    "profiles": {
+      "orcid": null,
+      "google_scholar": "dCff_bAAAAAJ",
+      "researchgate": null,
+      "linkedin": "duy-long-ha-7631926a",
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 223,
+    "firstName": "Anna",
+    "lastName": "Chrysostomou",
+    "fullName": "Anna Chrysostomou",
+    "affiliation": "Institut de Physique des 2 Infinis de Lyon (IP2I, UMR 5822)",
+    "university": "CNRS Nucléaire & Particules (IN2P3)",
+    "city": "Villeurbanne",
+    "country": "France",
+    "_entry_hash": "b7eb685355535010f0bddbaa22253922",
+    "locationString": "Villeurbanne, France",
+    "coordinates": {
+      "lat": 45.7660581,
+      "lng": 4.8796267
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Chargée de recherche",
+    "profiles": {
+      "orcid": "0000-0002-7720-9369",
+      "google_scholar": null,
+      "researchgate": "Anna-Chrysostomou-2",
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [
+      "black hole perturbation theory",
+      "quasinormal modes",
+      "gravitational waves"
+    ],
+    "searchConfidence": 1
+  },
+  {
+    "id": 224,
+    "firstName": "Alan S.",
+    "lastName": "Cornell",
+    "fullName": "Alan S. Cornell",
+    "affiliation": "Department of Physics",
+    "university": "University of Johannesburg",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "_entry_hash": "66e6429a14ee2291560a5ebd4fee0a86",
+    "locationString": "Johannesburg, South Africa",
+    "coordinates": {
+      "lat": -26.1853203,
+      "lng": 27.9971831
+    },
+    "homepage": "https://www.uj.ac.za/members/alan-cornell/",
+    "email": "acornell@uj.ac.za",
+    "academicTitle": "Professor",
+    "profiles": {
+      "orcid": "0000-0003-1896-4628",
+      "google_scholar": "hZXR16UAAAAJ",
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null,
+      "source": "google_scholar",
+      "scholar_id": "hZXR16UAAAAJ"
+    },
+    "researchInterests": [
+      "high energy theory",
+      "particle phenomenology",
+      "gravitational physics",
+      "physics education"
+    ],
+    "searchConfidence": 1
+  },
+  {
+    "id": 225,
+    "firstName": "Andrea",
+    "lastName": "Piccin",
+    "fullName": "Andrea Piccin",
+    "affiliation": "Hydrogeological Structure, Networks, and Water Domain, Territory and Green Systems Directorate",
+    "university": "Region of Lombardy",
+    "city": "Milan",
+    "country": "Italy",
+    "_entry_hash": "63018ae332a6e2279d3465fb89395808",
+    "locationString": "Milan, Italy",
+    "coordinates": {
+      "lat": 45.4641943,
+      "lng": 9.1896346
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 226,
+    "firstName": "Pascal",
+    "lastName": "Vuillemin",
+    "fullName": "Pascal Vuillemin",
+    "affiliation": "LLSETI (Languages, Literatures, Societies. Cross-Border and International Studies)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "_entry_hash": "db630c65e6288437c9e852a12d0eb670",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 227,
+    "firstName": "Flavio S.",
+    "lastName": "Anselmetti",
+    "fullName": "Flavio S. Anselmetti",
+    "affiliation": "Institute of Geological Sciences and Oeschger Centre for Climate Change Research",
+    "university": "University of Bern",
+    "city": "Bern",
+    "country": "Switzerland",
+    "_entry_hash": "7ba09212432dd069e913456add456c44",
+    "locationString": "Bern, Switzerland",
+    "coordinates": {
+      "lat": 46.9484742,
+      "lng": 7.4521749
+    },
+    "homepage": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_anselmetti_flavio/index_eng.html",
+    "email": null,
+    "academicTitle": "Professor",
+    "profiles": {
+      "orcid": "0000-0002-8785-3641",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
   }
 ]
