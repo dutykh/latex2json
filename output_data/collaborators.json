@@ -13867,5 +13867,301 @@
     },
     "researchInterests": [],
     "searchConfidence": 1
+  },
+  {
+    "id": 228,
+    "firstName": "Liliane",
+    "lastName": "Bou Nassif",
+    "fullName": "Liliane Bou Nassif",
+    "affiliation": "Centre d'Énergétique et de Thermique de Lyon (CETHIL)",
+    "university": "INSA de Lyon",
+    "city": "Villeurbanne",
+    "country": "France",
+    "_entry_hash": "134c466606bd2ccba6b7f054dc80dc5f",
+    "locationString": "Villeurbanne, France",
+    "coordinates": {
+      "lat": 45.7660581,
+      "lng": 4.8796267
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0009-0003-4027-5965",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 229,
+    "firstName": "Hervé",
+    "lastName": "Colin",
+    "fullName": "Hervé Colin",
+    "affiliation": "Laboratory for Solar Systems (L2S)",
+    "university": "CEA Grenoble/INES",
+    "city": "Le Bourget-Du-Lac",
+    "country": "France",
+    "_entry_hash": "36990f469814c72d4d0cf1ff7659edf8",
+    "locationString": "Le Bourget-Du-Lac, France",
+    "coordinates": {
+      "lat": 45.6470041,
+      "lng": 5.8595715
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Research Engineer",
+    "profiles": {
+      "orcid": "0000-0001-5685-8848",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 230,
+    "firstName": "Rim",
+    "lastName": "El Cheikh",
+    "fullName": "Rim El Cheikh",
+    "affiliation": "Laboratoire de Mathématiques (LAMA)",
+    "university": "University Savoie Mont Blanc",
+    "city": "Chambéry",
+    "country": "France",
+    "_entry_hash": "cddfce1aae9dae3b0e773f581e4cf66a",
+    "locationString": "Chambéry, France",
+    "coordinates": {
+      "lat": 45.5662672,
+      "lng": 5.9203636
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 231,
+    "firstName": "Joud",
+    "lastName": "Faraji",
+    "fullName": "Joud Faraji",
+    "affiliation": "Mathematics Department",
+    "university": "Khalifa University of Science and Technology",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "_entry_hash": "8d7bf83233d16f4ccae08b226ea83f0f",
+    "locationString": "Abu Dhabi, United Arab Emirates",
+    "coordinates": {
+      "lat": 24.4538352,
+      "lng": 54.3774014
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 232,
+    "firstName": "Stéphanie",
+    "lastName": "Giroux-Julien",
+    "fullName": "Stéphanie Giroux-Julien",
+    "affiliation": "Centre d'Énergétique et de Thermique de Lyon (CETHIL)",
+    "university": "INSA de Lyon",
+    "city": "Villeurbanne",
+    "country": "France",
+    "_entry_hash": "0308ead4ef98f0d705992e9304f6dfb2",
+    "locationString": "Villeurbanne, France",
+    "coordinates": {
+      "lat": 45.7660581,
+      "lng": 4.8796267
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Professor",
+    "profiles": {
+      "orcid": "0009-0005-4636-4306",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 233,
+    "firstName": "Jack C. M.",
+    "lastName": "Hughes",
+    "fullName": "Jack C. M. Hughes",
+    "affiliation": "Physics Department",
+    "university": "Khalifa University of Science and Technology",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "_entry_hash": "edb4ef21349eeaa9f03dc4292a7272c8",
+    "locationString": "Abu Dhabi, United Arab Emirates",
+    "coordinates": {
+      "lat": 24.4538352,
+      "lng": 54.3774014
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": null,
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 234,
+    "firstName": "Mohammadreza",
+    "lastName": "Najaftomaraei",
+    "fullName": "Mohammadreza Najaftomaraei",
+    "affiliation": "Ostim Technical University",
+    "university": "Ostim Technical University",
+    "city": "Ankara",
+    "country": "Türkiye",
+    "_entry_hash": "6f709e9a24abe075350636b92e9a4b97",
+    "locationString": "Ankara, Türkiye",
+    "coordinates": {
+      "lat": 39.9207759,
+      "lng": 32.8540497
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": null,
+    "profiles": {
+      "orcid": "0000-0002-7573-2631",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
+  },
+  {
+    "id": 235,
+    "firstName": "Hervé",
+    "lastName": "Pabiou",
+    "fullName": "Hervé Pabiou",
+    "affiliation": "Centre d'Énergétique et de Thermique de Lyon (CETHIL)",
+    "university": "INSA de Lyon",
+    "city": "Villeurbanne",
+    "country": "France",
+    "_entry_hash": "fc6c7852260b1747fe6945de45e58532",
+    "locationString": "Villeurbanne, France",
+    "coordinates": {
+      "lat": 45.7660581,
+      "lng": 4.8796267
+    },
+    "homepage": null,
+    "email": null,
+    "academicTitle": "Researcher",
+    "profiles": {
+      "orcid": "0000-0001-9242-6276",
+      "google_scholar": null,
+      "researchgate": null,
+      "linkedin": null,
+      "github": null,
+      "twitter": null,
+      "scopus": null,
+      "loop": null
+    },
+    "academicMetrics": {
+      "h_index": null,
+      "citations": null,
+      "i10_index": null,
+      "publications_count": null
+    },
+    "researchInterests": [],
+    "searchConfidence": 1
   }
 ]
