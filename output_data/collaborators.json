@@ -2888,7 +2888,7 @@
     "academicTitle": "Professor",
     "profiles": {
       "orcid": null,
-      "google_scholar": "cvOVca4AAAAJ",
+      "google_scholar": null,
       "researchgate": null,
       "linkedin": null,
       "github": null,
@@ -2900,9 +2900,7 @@
       "h_index": null,
       "citations": null,
       "i10_index": null,
-      "publications_count": null,
-      "source": "google_scholar",
-      "scholar_id": "cvOVca4AAAAJ"
+      "publications_count": null
     },
     "researchInterests": [],
     "searchConfidence": 0.5
@@ -3368,7 +3366,7 @@
       "orcid": null,
       "google_scholar": "7eh047gAAAAJ",
       "researchgate": null,
-      "linkedin": "fr",
+      "linkedin": null,
       "github": null,
       "twitter": null,
       "scopus": null,
